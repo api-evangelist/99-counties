@@ -72,9 +72,10 @@
 
 Everything profiled for 99 Counties is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/99-counties/](https://apis.io/providers/99-counties/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [99 Counties Commerce (UCP)](https://apis.io/apis/99-counties/99-counties-commerce-ucp/) — Agent-driven commerce for the 99 Counties Shopify store via the Universal Commerce Protocol over MCP — catalog search, cart, checkout, fulfillment, and…
+- [99 Counties API](https://apis.io/apis/99-counties/99-counties-api/) — 99 Counties API as documented publicly: 15 operations. Contract generated from the documentation by API Evangelist (2026-10-27); not the provider's own…
 
 ### Published properties
 
@@ -85,6 +86,29 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [99-counties-ucp](https://apis.io/servers/99-counties/99-counties-ucp/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetWellKnownCustomerAccountApiResponse](https://apis.io/schemas/99-counties/99-counties-get-well-known-customer-account-api-response/)
+- [PostCustomerApi202610GraphqlResponse](https://apis.io/schemas/99-counties/99-counties-post-customer-api202610-graphql-response/)
+- [PostOrgidApi202610GraphqlJsonRequest](https://apis.io/schemas/99-counties/99-counties-post-orgid-api202610-graphql-json-request/)
+- [PostOrgidApi202610GraphqlJsonResponse](https://apis.io/schemas/99-counties/99-counties-post-orgid-api202610-graphql-json-response/)
+- [PostWebhooksOrdersRequest](https://apis.io/schemas/99-counties/99-counties-post-webhooks-orders-request/)
+- [PostWebhooksOrdersResponse](https://apis.io/schemas/99-counties/99-counties-post-webhooks-orders-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [99 Counties Context](https://apis.io/jsonld/99-counties/99-counties-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [99 Counties API Rules](https://apis.io/rules/99-counties/99-counties-rules/)
 
 #### Security (2)
 
@@ -99,43 +123,53 @@ The permissions the API asks for.
 
 - [99 Counties Scopes](https://apis.io/scopes/99-counties/99-counties-scopes/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [99 Counties Rate Limits](https://apis.io/rate-limits/99-counties/99-counties-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://99counties.com)
 - [Documentation](https://99counties.com/agents.md)
+- [Getting started](https://shopify.dev/docs/agents/get-started/quickstart)
+- [API reference](https://99counties.com/.well-known/ucp)
 - [Sign up](https://99counties.com/account/register)
+- [Support](https://99counties.com/pages/faqs)
 - [Blog](https://99counties.com/blogs/main)
 - [Terms of service](https://99counties.com/policies/terms-of-service)
 - [Privacy policy](https://99counties.com/policies/privacy-policy)
+- [GitHub](https://github.com/99counties)
 
 ## API Evangelist rating
 
-**Kin Score 24.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.2** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 0.0 |
-| Contract governance | 18.2 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 25.6 |
-| Access clarity | 34.2 |
+| Discoverability | 66.7 |
+| Contract quality | 25.0 |
+| Contract governance | 35.6 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 49.4 |
+| Access clarity | 40.4 |
 
-**Agent readiness 14.7** — agent-aware
+**Agent readiness 33.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | platform (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
@@ -146,8 +180,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/99-counties/](https://apis.io/providers/99-counties/).
 
